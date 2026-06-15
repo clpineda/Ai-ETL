@@ -1,0 +1,17 @@
+{
+  "name": "offline-etl-agent",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "desktop:dev": "npm run tauri dev --workspace @offline-etl/desktop",
+    "desktop:build": "npm run tauri build --workspace @offline-etl/desktop",
+    "desktop:web": "npm run dev --workspace @offline-etl/desktop"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
+

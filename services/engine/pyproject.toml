@@ -1,0 +1,21 @@
+[project]
+name = "offline-etl-engine"
+version = "0.1.0"
+description = "Local FastAPI ETL engine for Offline ETL Agent"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi==0.115.12",
+  "uvicorn[standard]==0.34.3",
+  "duckdb==1.3.0",
+  "openpyxl==3.1.5",
+  "XlsxWriter==3.2.3",
+  "python-multipart==0.0.20",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==8.4.0", "httpx==0.28.1"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
